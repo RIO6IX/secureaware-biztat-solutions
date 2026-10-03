@@ -7,9 +7,9 @@
     "node": ">=22.13.0"
   },
   "scripts": {
-    "dev": "node --watch server/index.js",
-    "start": "node server/index.js",
-    "build": "node --check server/index.js && node --check public/app.js",
+    "dev": "node init && node --watch server/index.js",
+    "start": "node init && node server/index.js",
+    "build": "node init && node --check server/index.js && node --check public/app.js && node --check api/[...].js",
     "test": "node --test",
     "backup": "node scripts/backup.js",
     "restore": "node scripts/restore.js"
